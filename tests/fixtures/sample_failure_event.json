@@ -1,0 +1,6 @@
+{
+  "pipeline_name": "adf_bronze_load",
+  "failure_time": "2026-01-28T02:00:00Z",
+  "current_time": "2026-01-28T08:00:00Z",
+  "error_message": "Source file not arrived"
+}
