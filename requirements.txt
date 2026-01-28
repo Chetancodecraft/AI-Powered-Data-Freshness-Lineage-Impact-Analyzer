@@ -1,0 +1,36 @@
+pyyaml
+python-dotenv
+# Azure SDKs
+azure-identity
+azure-mgmt-datafactory
+azure-storage-blob
+azure-monitor-query
+
+# HTTP requests
+requests
+httpx
+
+# Data processing
+python-dateutil
+
+# AI/ML
+openai
+tiktoken
+google-generativeai
+
+
+# Testing
+pytest
+pytest-asyncio
+pytest-mock
+
+# Logging
+structlog
+
+# Type hints
+typing-extensions
+
+google-genai
+python-dotenv
+pyyaml
+requests

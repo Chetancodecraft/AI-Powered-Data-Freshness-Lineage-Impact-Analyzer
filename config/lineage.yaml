@@ -1,0 +1,14 @@
+pipelines:
+  adf_bronze_load:
+    produces:
+      - bronze_sales
+
+tables:
+  bronze_sales:
+    downstream:
+      - silver_sales
+  silver_sales:
+    downstream:
+      - gold_revenue
+  gold_revenue:
+    downstream: []

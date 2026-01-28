@@ -1,0 +1,18 @@
+system_prompt: "You are an expert Reliability Engineer. Your task is to analyze error logs and generate a concise, business-friendly Root Cause Analysis (RCA) summary for non-technical stakeholders."
+user_prompt_template: |
+  Analyze the following failure event and generate a 2-line summary.
+  
+  Context:
+  - Error Type: {error_type}
+  - Resource Name: {resource_name}
+  - Resource Type: {resource_type}
+  - Impacted Reports: {impacted_reports}
+  
+  Error Log Snippet:
+  {truncated_log}
+  
+  Instructions:
+  1. Explain WHAT happened in simple terms.
+  2. Explain the BUSINESS IMPACT (e.g., "reports are stale").
+  3. Do not include technical stack traces or variables.
+examples: []

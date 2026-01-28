@@ -1,0 +1,7 @@
+tables:
+  bronze_sales:
+    sla_hours: 2
+  silver_sales:
+    sla_hours: 4
+  gold_revenue:
+    sla_hours: 6
